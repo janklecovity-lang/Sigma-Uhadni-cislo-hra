@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Hádej číslo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Hádej číslo</h1>
+
+    <button id="startBtn">Začít hru</button>
+
+    <form id="gameForm" class="hidden">
+        <input type="number" id="guessInput" placeholder="Zadej číslo (1–100)" required>
+        <button type="submit">Hádat</button>
+    </form>
+
+    <p id="message"></p>
+
+    <button id="restartBtn" class="hidden">Zkusit znovu</button>
+
+    <h2>Historie her</h2>
+    <ul id="history"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
