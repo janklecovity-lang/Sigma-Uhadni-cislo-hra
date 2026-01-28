@@ -10,10 +10,16 @@
 <div class="container">
     <h1>Hádej číslo</h1>
 
+    <select id="difficulty">
+        <option value="10">1 – 10</option>
+        <option value="100" selected>1 – 100</option>
+        <option value="1000">1 – 1000</option>
+    </select>
+
     <button id="startBtn">Začít hru</button>
 
     <form id="gameForm" class="hidden">
-        <input type="number" id="guessInput" placeholder="Zadej číslo (1–100)" required>
+        <input type="number" id="guessInput" placeholder="Zadej číslo" />
         <button type="submit">Hádat</button>
     </form>
 
