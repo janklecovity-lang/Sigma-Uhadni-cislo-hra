@@ -4,7 +4,7 @@ body {
 }
 
 .container {
-    width: 300px;
+    width: 320px;
     margin: 50px auto;
     padding: 20px;
     background: white;
@@ -18,7 +18,7 @@ button {
     cursor: pointer;
 }
 
-input {
+input, select {
     width: 100%;
     padding: 8px;
     margin-top: 10px;
@@ -31,6 +31,10 @@ input {
 #message {
     margin-top: 15px;
     font-weight: bold;
+}
+
+.error {
+    border: 2px solid red;
 }
 
 ul {
